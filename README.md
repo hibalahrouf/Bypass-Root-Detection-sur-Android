@@ -5,7 +5,7 @@ Trois approches explorées : **Medusa**, **Objection** et **Frida pur**.
 
 ---
 
-## ⚙️ Environnement
+##  Environnement
 
 | Outil | Version |
 |-------|---------|
@@ -20,7 +20,7 @@ Trois approches explorées : **Medusa**, **Objection** et **Frida pur**.
 
 ---
 
-## 🧩 Lab 1 — Medusa
+##  — Medusa
 
 Medusa est un framework modulaire au-dessus de Frida. Il propose des "recettes" prêtes à l'emploi, sans avoir à écrire de code.
 
@@ -32,7 +32,7 @@ Pour RootBeer, on charge le module `rootbeer_detection_bypass` depuis la console
 
 ---
 
-## 🐚 Lab 2 — Objection
+## — Objection
 
 Objection transforme Frida en shell interactif. On peut explorer la mémoire en live, lister les classes/méthodes et poser des hooks à la volée.
 
@@ -52,13 +52,13 @@ La commande `android root disable` pose automatiquement des dizaines de hooks en
 
 ![Objection 100%](./images/5.png)
 
-### Bonus — Traçage des appels natifs
+###  — Traçage des appels natifs
 
 `frida-trace` permet d'isoler les appels à `fopen` et de confirmer que l'app essaie d'ouvrir des fichiers système (`/sbin/su`, `/system/bin/busybox`…) pour détecter le root.
 
 ---
 
-## 🔧 Lab 3 — Frida Pur
+## 🔧— Frida Pur
 
 Le lab le plus technique : on écrit ses propres scripts JS pour comprendre ce que font Medusa et Objection sous le capot.
 
@@ -162,7 +162,7 @@ frida -U -f com.scottyab.rootbeer.sample -l bypass_root_basic.js -l bypass_nativ
 
 ---
 
-## 📊 Comparaison des outils
+##  Comparaison des outils
 
 | Outil | Pour | Contre | Quand l'utiliser |
 |-------|------|--------|-----------------|
